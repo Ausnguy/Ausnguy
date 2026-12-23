@@ -1,21 +1,56 @@
-# 💫 About Me:
-Currently working on: Data and AI projects<br>Open to: Collaborating on interesting projects<br>Currently learning: Data engineering and cloud<br>Ask me about: Python, SQL, and analytics<br>Fun fact: I used to run an e-commerce business
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Austin Nguyen. MIS at the University of Houston, Class of 2027.">
+</picture>
+</p>
 
+I build data systems end to end: the pipeline, the model, the dashboard and the app around them. I'm a Data Analyst Intern at Hewlett Packard Enterprise, and before that I ran an Amazon store to $75K+ in revenue.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/austin-nguyen-business) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ausnguy2@gmail.com) 
+**Looking for** a Spring 2027 internship or a new-grad role from Summer 2027 in data analytics, BI or data science.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=AustinNguyen1&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=AustinNguyen1&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AustinNguyen1&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[**Portfolio**](https://ausnguy.github.io/austin-portfolio/) &nbsp;·&nbsp; [**Resume**](https://ausnguy.github.io/austin-portfolio/resume.pdf) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/austin-nguyen-business/) &nbsp;·&nbsp; [**Email**](mailto:ausnguybusiness@gmail.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AustinNguyen1&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Projects
 
----
-[![](https://komarev.com/ghpvc/?username=AustinNguyen1&icon=0&color=0)](https://visitcount.itsvg.in)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ausnguy/Interdomain"><img src="assets/interdomain.jpg" width="100%" alt="Globe with network routes drawn between points"></a>
+      <h3><a href="https://github.com/Ausnguy/Interdomain">Interdomain</a></h3>
+      <p>Watches the internet's routing table change in real time. Handles about 8,700 events a second, and batching plus pre-aggregation cut dashboard queries from 13–27&nbsp;s to 44–62&nbsp;ms.</p>
+      <p><sub>Python, Kafka, PostgreSQL, FastAPI, React · Solo, in progress</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ausnguy/CaseQuest-2026"><img src="assets/parvius.jpg" width="100%" alt="Parvius manager console beside the engineer's phone app"></a>
+      <h3><a href="https://github.com/Ausnguy/CaseQuest-2026">Parvius</a></h3>
+      <p>Flags oil-field machines likely to fail within 3 days, so a manager can send an engineer with the right parts. Built for a ConocoPhillips-sponsored case competition. <a href="https://casequest-2026.vercel.app">Try the live demo</a>.</p>
+      <p><sub>Python, NumPy, TypeScript, Redis, Expo · Team of 5, I built the front end and failure model</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/UH-MIS3371/MIS3371-Section10129-Group14"><img src="assets/marketstreet.jpg" width="100%" alt="3D candlestick chart with a trade order form"></a>
+      <h3><a href="https://github.com/UH-MIS3371/MIS3371-Section10129-Group14">MarketStreet</a></h3>
+      <p>Paper trading for beginners. The order form and system design are done. Next is the logic that accepts or rejects each simulated trade and says why.</p>
+      <p><sub>HTML, CSS, JavaScript · Team lead, team of 6, in progress</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ausnguy.github.io/austin-portfolio/"><img src="assets/portfolio.jpg" width="100%" alt="Portfolio site styled as a spreadsheet"></a>
+      <h3><a href="https://github.com/Ausnguy/austin-portfolio">Austin_Nguyen.xlsx</a></h3>
+      <p>My portfolio, built as a working spreadsheet. Click a cell and the formula bar explains it, or ask the assistant about my work.</p>
+      <p><sub>React, Three.js, Tailwind CSS, Cloudflare Workers AI · Solo</sub></p>
+    </td>
+  </tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Also:** [AgentBoard](https://github.com/Ausnguy/AgentBoard) coordinates a team's Claude Code agents through a GitHub Issue, and [launch-video](https://github.com/Ausnguy/launch-video-skill) is a Claude Code skill for making product launch videos.
+
+## Tools
+
+<table>
+  <tr><td><b>Data</b></td><td>Python, SQL, pandas, Kafka, PostgreSQL, Docker</td></tr>
+  <tr><td><b>Machine learning</b></td><td>scikit-learn, XGBoost, PyTorch, NumPy</td></tr>
+  <tr><td><b>Analytics</b></td><td>Power BI, DAX, Power Query, Tableau, Excel</td></tr>
+  <tr><td><b>Web</b></td><td>FastAPI, React, TypeScript, Three.js</td></tr>
+</table>
